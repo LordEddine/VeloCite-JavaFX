@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.velocitejavafx.VeloCiteController">
+        <padding>
+            <Insets topRightBottomLeft="15" />
+        </padding>
+
+    <top>
+        <Label text="Comptoir de location VeloCite" />
+    </top>
+
+    <center>
+        <ListView fx:id="listeVelo" prefHeight="230" prefWidth="300" />
+    </center>
+
+    <bottom>
+        <VBox>
+            <padding>
+                <Insets top="10" />
+            </padding>
+            <Label fx:id="message" />
+            <Label fx:id="revenus" />
+        </VBox>
+    </bottom>
+
+    <right>
+        <VBox spacing="10">
+            <padding>
+                <Insets left="15" />
+            </padding>
+            <GridPane hgap="8" vgap="8">
+                <Label text="Courriel" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                <TextField fx:id="champCourriel" promptText="eddine@exemple.ca" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                <Label text="Heures" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                <TextField fx:id="champHeures" promptText="de 1 a 8 heures" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+            </GridPane>
+
+            <HBox spacing="10">
+                <Button onAction="#louer" text="Louer" />
+                <Button onAction="#retourner" text="Retourner" />
+            </HBox>
+
+            <Label text="Nouveau Velo (Bonus 1)" />
+
+            <GridPane hgap="8" vgap="8">
+                <Label text="Numero" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                <TextField fx:id="champNumero" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                <Label text="Type" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                <TextField fx:id="champType" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                <Label text="Tarif($/h)" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                <TextField fx:id="champTarif" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+            </GridPane>
+
+            <HBox spacing="10">
+                <CheckBox fx:id="caseElectrique" mnemonicParsing="false" text="Electrique" />
+                <Button text="Ajouter" onAction="#ajouter"/>
+            </HBox>
+
+            <Label text="Nouveau Membre (Bonus 2)"/>
+
+            <GridPane hgap="8" vgap="8">
+                <Label text="Nom" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                <TextField fx:id="champNom" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                <Label text="Courriel" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                <TextField fx:id="champNouveauCourriel" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+            </GridPane>
+
+            <Button text="Inscrire" onAction="#inscrire"/>
+
+        </VBox>
+    </right>
+
+</BorderPane>
